@@ -59,7 +59,7 @@ export const STAGE_1: FlowchartStage = {
       id: 'chk-1.1',
       code: '1.1',
       label:
-        'Documento emitido pelo Diretor-Geral da unidade de lotação solicitando a redistribuição do servidor do Ifes à instituição de destino, dirigido à Reitora;',
+        'Documento emitido pelo Diretor-Geral da unidade de lotação solicitando a redistribuição do servidor do Ifes à instituição de destino, dirigido à Reitora, com o link do edital de ingresso do servidor (na permuta, os links dos editais dos dois servidores);',
     },
     {
       id: 'chk-1.2',
@@ -70,7 +70,7 @@ export const STAGE_1: FlowchartStage = {
     {
       id: 'chk-1.3',
       code: '1.3',
-      label: 'ADCOVAGA da contrapartida;',
+      label: 'ADCOVAGA da contrapartida (somente na redistribuição em contrapartida a código de vaga desocupado; não se aplica à permuta);',
     },
     {
       id: 'chk-1.4',
@@ -143,7 +143,7 @@ export const STAGE_4: DecisionStageData = {
   title: 'Ponto de Decisão e Expedição de Ofício',
   actor: 'Reitoria Ifes',
   question:
-    'O processo já contém o Ofício do(a) Reitor(a) da instituição de destino E o ADCOVAGA?',
+    'O processo já contém o Ofício do(a) Reitor(a) da instituição de destino E o ADCOVAGA (exceto na permuta)?',
   branches: [
     {
       id: 'chk-4.sim',
@@ -204,7 +204,7 @@ export const DRGP_CHECKLIST_GROUPS: ChecklistGroup[] = [
       {
         id: 'chk-1.1',
         number: '02',
-        text: 'Documento do Diretor-Geral da unidade de lotação solicitando a redistribuição à Reitora.',
+        text: 'Documento do Diretor-Geral da unidade de lotação solicitando a redistribuição à Reitora, com o link do edital de ingresso do servidor (na permuta, um link para cada servidor).',
         reference: 'Item 1.1',
       },
       {
@@ -216,7 +216,7 @@ export const DRGP_CHECKLIST_GROUPS: ChecklistGroup[] = [
       {
         id: 'chk-1.3',
         number: '04',
-        text: 'ADCOVAGA da contrapartida emitido e anexado aos autos.',
+        text: 'ADCOVAGA da contrapartida emitido e anexado aos autos (só quando a contrapartida é código de vaga desocupado; não se aplica à permuta).',
         reference: 'Item 1.3',
       },
       {
@@ -302,13 +302,13 @@ export const DRGP_CHECKLIST_GROUPS: ChecklistGroup[] = [
       {
         id: 'chk-4.nao',
         number: '16',
-        text: 'Se ausente anuência/ADCOVAGA do destino: expedição de Ofício da Reitora à instituição de destino e juntada do retorno.',
+        text: 'Se ausente anuência/ADCOVAGA do destino (ADCOVAGA não se aplica à permuta): expedição de Ofício da Reitora à instituição de destino e juntada do retorno.',
         reference: 'Etapa 4 · Caminho NÃO',
       },
       {
         id: 'chk-4.sim',
         number: '17',
-        text: 'Com instrução completa (Ofício Reitor(a) destino + ADCOVAGA): emissão de Ofício da Reitora ao MEC.',
+        text: 'Com instrução completa (Ofício Reitor(a) destino + ADCOVAGA, este exceto na permuta): emissão de Ofício da Reitora ao MEC.',
         reference: 'Etapa 4 · Caminho SIM',
       },
       {
