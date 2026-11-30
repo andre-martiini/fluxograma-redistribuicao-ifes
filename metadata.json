@@ -2,5 +2,5 @@
   "name": "Fluxograma Executivo de Redistribuição — Ifes",
   "description": "Fluxograma executivo em página única A4 (Paisagem e Retrato) para instrução e tramitação de processos de redistribuição de servidores no Ifes, com checklist interativo DRGP e impressão em PDF.",
   "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+  "majorCapabilities": []
 }
