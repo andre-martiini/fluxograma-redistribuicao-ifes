@@ -1,20 +1,10 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Fluxograma Executivo de Redistribuição — Ifes
 
-# Run and deploy your AI Studio app
+Fluxograma interativo (A4, paisagem ou retrato) dos processos de redistribuição de servidores, com checklist DRGP e impressão em PDF. Feito pela DRGP no Google AI Studio.
 
-This contains everything you need to run your app locally.
+Página publicada: https://andre-martiini.github.io/fluxograma-redistribuicao-ifes/
 
-View your app in AI Studio: https://ai.studio/apps/e8c054de-a5e0-4ca2-9ae0-b3080de72dc7
+- Rodar local: `npm install` e `npm run dev`
+- Publicar: `npm run deploy` (gera a build e envia para a branch `gh-pages`)
 
-## Run Locally
-
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+Não usa chave de API nem servidor: é uma página estática. As marcações do checklist ficam só no navegador de quem usa.
